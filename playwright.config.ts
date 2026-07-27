@@ -8,7 +8,7 @@ export default defineConfig({
   reporter: 'html',
   use: {
     baseURL: 'https://www.saucedemo.com',
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure',
   },
   projects: [
