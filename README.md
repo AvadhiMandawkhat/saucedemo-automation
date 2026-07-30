@@ -17,7 +17,7 @@ built with Playwright and TypeScript, following the Page Object Model design pat
 ---
 
 ## Project Structure
-
+```
 saucedemo-automation/
 ├── pages/
 │ ├── LoginPage.ts # Login page elements and actions
@@ -30,7 +30,7 @@ saucedemo-automation/
 ├── .github/workflows/
 │ └── playwright.yml # GitHub Actions CI/CD pipeline
 └── playwright.config.ts # Playwright configuration
-
+```
 
 ---
 
